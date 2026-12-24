@@ -1,0 +1,879 @@
+===== 📦 MODULE FREE UGC =====
+• ReplicatedStorage.src.Systems.AdminCommands.Args.FreeUGCProgressArg
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCController
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCEnums
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCNet
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCPadController
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCRoot
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCSlice
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCStore
+• ReplicatedStorage.src.Systems.FreeUGC.FreeUGCToolkit
+• ReplicatedStorage.src.Systems.FreeUGC.Stories.FreeUGCMenu.story
+• ReplicatedStorage.src.Systems.FreeUGC.UI.FreeUGCMenu
+• ReplicatedStorage.src.Systems.FreeUGC.UseFreeUGCQuest
+• ReplicatedStorage.src.Systems.Transition.TransitionDebugController
+
+▶ ReplicatedStorage.src.Systems.AdminCommands.Args.FreeUGCProgressArg
+  = function: 0x0a0323e8e6f08aec
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCController
+  RoamStart = (fungsi)
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCEnums
+  ClaimResults = {
+    AlreadyOwned = AlreadyOwned
+    Busy = Busy
+    Failed = Failed
+    Locked = Locked
+    NeedsTask = NeedsTask
+    NeedsTime = NeedsTime
+    NoEvent = NoEvent
+    NotInGroup = NotInGroup
+    NotLoaded = NotLoaded
+    OffSale = OffSale
+    Prompted = Prompted
+    RateLimited = RateLimited
+    SoldOut = SoldOut
+  }
+  DayStates = {
+    Claimed = Claimed
+    Counting = Counting
+    Locked = Locked
+    Ready = Ready
+    SoldOut = SoldOut
+    Waiting = Waiting
+  }
+  ItemKinds = {
+    Back = Back
+    Hat = Hat
+    Shoulder = Shoulder
+  }
+  TaskKinds = {
+    Challenge = Challenge
+    Chapter = Chapter
+    Rift = Rift
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCNet
+  Claim = {
+    answering = {
+    }
+    at = {
+      file = ReplicatedStorage.src.Systems.FreeUGC.FreeUGCNet
+      line = 53
+    }
+    kind = query
+    live = {
+      def = {
+        answering = {
+          bytes = 3
+          fields = 2
+          read = (fungsi)
+          write = (fungsi)
+        }
+        answers = {
+          bytes = 1
+          fields = 2
+          read = (fungsi)
+          runs = 128
+          write = (fungsi)
+        }
+        asking = {
+          bytes = 2
+          fields = 1
+          read = (fungsi)
+          write = (fungsi)
+        }
+        asks = {
+          …
+        }
+        blockBytes = 66
+        file = ReplicatedStorage.src.Systems.FreeUGC.FreeUGCNet
+        id = 0
+        kind = query
+        line = 53
+        maxBytes = 65
+        name = Claim
+        request = {
+          cell = {
+            kind = str
+            marker = none
+            params = {
+              max = 64
+              min = 1
+            }
+            validates = {
+            }
+          }
+          expected = {
+            at = {
+              str(1,64) = 1
+            }
+            texts = {
+              1 = str(1,64)
+            }
+          }
+          fixed = false
+          marker = none
+          maxBytes = 65
+          paths = {
+            at = {
+              Claim.request = 1
+            }
+            texts = {
+              1 = Claim.request
+            }
+          }
+          read = (fungsi)
+          sidecar = {
+            bears = false
+            refs = {
+            }
+            slotOf = {
+            }
+          }
+          tag = {
+            expectId = 1
+            pathId = 1
+          }
+          write = (fungsi)
+        }
+        response = {
+          cell = {
+            kind = enum
+            marker = none
+            params = {
+              names = {
+                1 = AlreadyOwned
+                2 = Busy
+                3 = Failed
+                4 = Locked
+                5 = NeedsTask
+                6 = NeedsTime
+                7 = NoEvent
+                8 = NotInGroup
+                9 = NotLoaded
+                10 = OffSale
+                11 = Prompted
+                12 = RateLimited
+                13 = SoldOut
+              }
+            }
+            validates = {
+              …
+            }
+          }
+          expected = {
+            at = {
+              enum(["AlreadyOwned","Busy","Failed","Locked","NeedsTask","NeedsTime","NoEvent","NotInGroup","NotLoaded","OffSale","Prompted","RateLimited","SoldOut"]) = 1
+            }
+            texts = {
+              1 = enum(["AlreadyOwned","Busy","Failed","Locked","NeedsTask","NeedsTime","NoEvent","NotInGroup","NotLoaded","OffSale","Prompted","RateLimited","SoldOut"])
+            }
+          }
+          fixed = true
+          grid = {
+            fromIndex = (fungsi)
+            span = 12
+            toIndex = (fungsi)
+            whole = false
+            width = 4
+          }
+          marker = none
+          maxBytes = 1
+          paths = {
+            at = {
+              Claim.response = 1
+            }
+            texts = {
+              1 = Claim.response
+            }
+          }
+          read = (fungsi)
+          sidecar = {
+            bears = false
+            refs = {
+            }
+            slotOf = {
+            }
+          }
+          tag = {
+            expectId = 1
+            pathId = 1
+          }
+          write = (fungsi)
+        }
+      }
+      id = 0
+      isServer = false
+      name = Claim
+      session = {
+        arms = 0
+        asked = {
+          1 = 0
+          2 = 0
+        }
+        at = 1798094180.994023
+        boundary = {
+          ctx = {
+            now = 0
+          }
+          heard = {
+          }
+          hostile = {
+            …
+          }
+          live = true
+          name = FreeUGC
+          quiet = {
+          }
+          running = {
+          }
+          stamps = {
+          }
+          took = false
+          trusted = {
+            now = 0
+          }
+        }
+        busy = false
+        closed = false
+        early = {
+        }
+        fields = {
+          1 = 0
+          2 = 0
+        }
+        heard = {
+          answering = {
+          }
+          heard = {
+          }
+          held = {
+          }
+          holds = {
+          }
+          told = {
+          }
+        }
+        isServer = false
+        latest = {
+        }
+        link = {
+          admitted = 0
+          audience = {
+          }
+          divergent = {
+          }
+          divergentLossy = {
+          }
+          epoch = 0
+          holds = 0
+          isServer = false
+          joiners = {
+          }
+          joining = {
+          }
+          kind = 0
+          last = 0
+          lossy = false
+          name = FreeUGC
+          queued = false
+          ready = {
+          }
+          room = 1024
+          runs = 0
+          sending = true
+          seq = 0
+          shared = {
+            1 = {
+            }
+            2 = {
+            }
+            3 = {
+            }
+            4 = {
+            }
+            5 = {
+            }
+          }
+          sharedLossy = {
+          }
+          transport = {
+            heard = {
+              1 = Connection
+              2 = Connection
+              3 = Connection
+            }
+            isServer = false
+            namespace = FreeUGC
+            remotes = {
+              handshake = handshake
+              reliable = reliable
+              unreliable = unreliable
+            }
+          }
+          waiting = {
+          }
+          widest = 0
+          wrote = 0
+        }
+        newest = {
+        }
+        order = {
+        }
+        pending = {
+          count = 0
+          deadlines = {
+            count = 0
+            keys = {
+            }
+            values = {
+            }
+          }
+          live = {
+          }
+          namespace = FreeUGC
+          next = 0
+        }
+        plan = {
+          spent = 0
+          target = 0
+          took = false
+        }
+        purse = {
+        }
+        reserve = 0
+        rings = {
+        }
+        roster = {
+          all = (fungsi)
+          onAdded = (fungsi)
+          onRemoving = (fungsi)
+        }
+        router = {
+          answered = (fungsi)
+          boundary = {
+            …
+          }
+          epoch = 1798066851.56936
+          head = {
+            1 = 0
+            2 = 0
+            3 = 0
+          }
+          heard = {
+            …
+          }
+          heardSeq = {
+          }
+          into = {
+            1 = 0
+          }
+          latest = {
+          }
+          naming = {
+            bytes = 1
+            fields = 1
+            read = (fungsi)
+            write = (fungsi)
+          }
+          pending = {
+            …
+          }
+          sections = {
+          }
+          space = {
+            byId = {
+              0 = {
+                …
+              }
+              1 = {
+                …
+              }
+            }
+            byName = {
+              Claim = {
+                …
+              }
+            }
+            count = 2
+            descriptor = FreeUGC;Claim=query(str(1,64))(enum(["AlreadyOwned","Busy","Failed","Locked","NeedsTask","NeedsTime","NoEvent","NotInGroup","NotLoaded","OffSale","Prompted","RateLimited","SoldOut"]))
+            hash = {
+              1 = 2483420470
+              2 = 564194817
+            }
+            list = {
+              1 = {
+                …
+              }
+            }
+            space = FreeUGC
+          }
+          streams = {
+          }
+        }
+        sets = {
+        }
+        space = {
+          …
+        }
+        started = true
+        transport = {
+          …
+        }
+        unhook = {
+        }
+        watching = false
+      }
+      space = FreeUGC
+      waiting = {
+      }
+    }
+    of = {
+      …
+    }
+    reply = {
+      …
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCPadController
+  RoamStart = (fungsi)
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCRoot
+  Component = (fungsi)
+  MountType = Full
+  View = {
+    Data = {
+      BlurEnabled = false
+      FreezesControls = true
+      HidesAmbient = true
+    }
+    Name = FreeUGC
+    Visible = (fungsi)
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCSlice
+  Actions = {
+    close = (fungsi)
+    open = (fungsi)
+    setClaiming = (fungsi)
+    setJoined = (fungsi)
+    toggle = (fungsi)
+  }
+  Constants = {
+    ViewName = FreeUGC
+  }
+  Signals = {
+    Claim = {
+      DebugMode = false
+      HandlerListHead = {
+        Connected = true
+        Function = (fungsi)
+        Signal = {
+          …
+        }
+      }
+    }
+    Join = {
+      DebugMode = false
+      HandlerListHead = {
+        Connected = true
+        Function = (fungsi)
+        Signal = {
+          …
+        }
+      }
+    }
+    Play = {
+      DebugMode = false
+      HandlerListHead = {
+        Connected = true
+        Function = (fungsi)
+        Signal = {
+          …
+        }
+      }
+    }
+  }
+  State = {
+    Claiming = (fungsi)
+    IsOpen = (fungsi)
+    Joined = (fungsi)
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCStore
+  Actions = {
+    replace = (fungsi)
+    setSoldOutAt = (fungsi)
+    setStock = (fungsi)
+    takeOne = (fungsi)
+  }
+  State = {
+    FreeUGCStock = (fungsi)
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.FreeUGCToolkit
+  Constants = {
+    AnyDifficulty = Any
+    CountedAtAttribute = FreeUGCCountedAt
+    FreeUGC = {
+      CloseHours = 12
+      Enabled = true
+      Event = FreeUGC2026
+      Items = {
+        ChumControlHelmet = {
+          Date = 2026-12-23
+          Day = 6
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 8
+            Difficulty = Any
+            Kind = Rift
+            Level = 
+          }
+        }
+        ChumControlPlanktonPal = {
+          Date = 2026-12-22
+          Day = 5
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 1
+            Difficulty = Normal
+            Kind = Chapter
+            Level = JellyfishFields15
+          }
+        }
+        DoodleBobPal = {
+          Date = 2026-12-21
+          Day = 4
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 1
+            Difficulty = Normal
+            Kind = Chapter
+            Level = JellyfishFields10
+          }
+        }
+        GarySnail = {
+          Date = 2026-12-24
+          Day = 7
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 3
+            Difficulty = Any
+            Kind = Challenge
+            Level = 
+          }
+        }
+        PresentBob = {
+          Date = 2026-12-18
+          Day = 1
+          Hour = 15
+          Minute = 30
+          Task = {
+            Count = 1
+            Difficulty = Normal
+            Kind = Chapter
+            Level = ConchStreet10
+          }
+        }
+        SantaBobHat = {
+          Date = 2026-12-19
+          Day = 2
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 1
+            Difficulty = Normal
+            Kind = Chapter
+            Level = DowntownBikiniBottom5
+          }
+        }
+        SleighGaryPal = {
+          Date = 2026-12-20
+          Day = 3
+          Hour = 9
+          Minute = 0
+          Task = {
+            Count = 1
+            Difficulty = Normal
+            Kind = Chapter
+            Level = DowntownBikiniBottom15
+          }
+        }
+      }
+      PlayMinutes = 60
+    }
+    Items = {
+      ChumControlHelmet = {
+        AssetId = 80675617672662
+        DisplayName = Chum Control Helmet
+        Icon = rbxassetid://73144796173028
+        Kind = Hat
+        ReferenceName = ChumControlHelmet
+      }
+      ChumControlPlanktonPal = {
+        AssetId = 101899857632640
+        DisplayName = Chum Control Plankton Pal
+        Icon = rbxassetid://73265100014076
+        Kind = Shoulder
+        ReferenceName = ChumControlPlanktonPal
+      }
+      DoodleBobPal = {
+        AssetId = 104605991274587
+        DisplayName = DoodleBob Pal
+        Icon = rbxassetid://115529250005408
+        Kind = Shoulder
+        ReferenceName = DoodleBobPal
+      }
+      GarySnail = {
+        AssetId = 90259187955462
+        DisplayName = Gary the Snail
+        Icon = rbxassetid://80604366873848
+        Kind = Back
+        ReferenceName = GarySnail
+      }
+      PresentBob = {
+        AssetId = 118610406181834
+        DisplayName = PresentBob
+        Icon = rbxassetid://129520956328710
+        Kind = Back
+        ReferenceName = PresentBob
+      }
+      SantaBobHat = {
+        AssetId = 127050703854083
+        DisplayName = SantaBob Hat
+        Icon = rbxassetid://91267556743832
+        Kind = Hat
+        ReferenceName = SantaBobHat
+      }
+      SleighGaryPal = {
+        AssetId = 139617304590318
+        DisplayName = Santa's Sleigh Gary Pal
+        Icon = rbxassetid://76147774317604
+        Kind = Shoulder
+        ReferenceName = SleighGaryPal
+      }
+    }
+    PadArtName = UGC
+    PadTag = UGCPodium
+  }
+  CountsWin = (fungsi)
+  Enums = {
+    ClaimResults = {
+      AlreadyOwned = AlreadyOwned
+      Busy = Busy
+      Failed = Failed
+      Locked = Locked
+      NeedsTask = NeedsTask
+      NeedsTime = NeedsTime
+      NoEvent = NoEvent
+      NotInGroup = NotInGroup
+      NotLoaded = NotLoaded
+      OffSale = OffSale
+      Prompted = Prompted
+      RateLimited = RateLimited
+      SoldOut = SoldOut
+    }
+    DayStates = {
+      Claimed = Claimed
+      Counting = Counting
+      Locked = Locked
+      Ready = Ready
+      SoldOut = SoldOut
+      Waiting = Waiting
+    }
+    ItemKinds = {
+      Back = Back
+      Hat = Hat
+      Shoulder = Shoulder
+    }
+    TaskKinds = {
+      Challenge = Challenge
+      Chapter = Chapter
+      Rift = Rift
+    }
+  }
+  GetClosesAt = (fungsi)
+  GetDay = (fungsi)
+  GetDayState = (fungsi)
+  GetDays = (fungsi)
+  GetEvent = (fungsi)
+  GetItem = (fungsi)
+  GetItemByAsset = (fungsi)
+  GetNextUnlock = (fungsi)
+  GetPlaySeconds = (fungsi)
+  GetRecord = (fungsi)
+  GetTaskLock = (fungsi)
+  GetTaskText = (fungsi)
+  GetTimeTarget = (fungsi)
+  GetToday = (fungsi)
+  IsOpen = (fungsi)
+  IsSoldOut = (fungsi)
+  IsTaskDone = (fungsi)
+  IsUnlocked = (fungsi)
+  SpendTime = (fungsi)
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.Stories.FreeUGCMenu.story
+  controls = {
+    Joined = true
+    Scenario = {
+      ControlValue = Day3
+      DefIndex = 1
+      EntryType = Control
+      List = {
+        1 = Day3
+        2 = Ready
+        3 = Rollover
+        4 = Locked
+        5 = LastDay
+      }
+      Type = Choose
+    }
+    TaskLocked = false
+  }
+  story = (fungsi)
+  vide = {
+    action = (fungsi)
+    apply = (fungsi)
+    batch = (fungsi)
+    changed = (fungsi)
+    cleanup = (fungsi)
+    context = (fungsi)
+    create = (fungsi)
+    derive = (fungsi)
+    effect = (fungsi)
+    indexes = (fungsi)
+    mount = (fungsi)
+    read = (fungsi)
+    root = (fungsi)
+    show = (fungsi)
+    source = (fungsi)
+    spring = (fungsi)
+    step = (fungsi)
+    subscribe = (fungsi)
+    switch = (fungsi)
+    untrack = (fungsi)
+    values = (fungsi)
+    version = {
+      major = 0
+      minor = 4
+      patch = 0
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.UI.FreeUGCMenu
+  = function: 0xd31edbf091c0e042
+
+▶ ReplicatedStorage.src.Systems.FreeUGC.UseFreeUGCQuest
+  = function: 0xb1eb0d5e9bc900a0
+
+▶ ReplicatedStorage.src.Systems.Transition.TransitionDebugController
+  RoamStart = (fungsi)
+
+===== 🖼 LAYAR FREE UGC (semua teks, 👻 = disembunyiin) =====
+   @Background.Bleed = 200
+   CanvasHolder.Canvas.Stage.TasksCard.Title  →  DAY 7 TASKS
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 18
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page1.List.Rows.Task4.Button.Label  →  Complete Chapter 10 of Conch Street on Normal
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 19
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page2.List.Rows.Task4.Button.Label  →  Complete Chapter 5 of Pusat Kota Bikini Bottom on Normal
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 20
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page3.List.Rows.Task4.Button.Label  →  Complete Chapter 15 of Pusat Kota Bikini Bottom on Normal
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 21
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page4.List.Rows.Task4.Button.Label  →  Complete Chapter 10 of Ladang Ubur-Ubur on Normal
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 22
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page5.List.Rows.Task4.Button.Label  →  Complete Chapter 15 of Ladang Ubur-Ubur on Normal
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 23
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task4.Button.Label  →  Complete 8 Rifts on any difficulty
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page6.List.Rows.Task4.Button.Progress.Content.Text  →  0/8
+   CanvasHolder.Canvas.Stage.TasksCard.Page7.List.LockedNotice.Label  →  UNLOCKS IN 8J 23M
+   CanvasHolder.Canvas.Stage.TasksCard.Page7.List.LockedNotice.Label  →  Its tasks show up on DESEMBER 24
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task1.Button.Label  →  Like Game Ini
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task2.Button.Label  →  Gabung Komunitas
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task2.Button.Action.Content.Text  →  BERGABUNG
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task3.Button.Label  →  Play 60 Minutes
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task3.Button.Progress.Content.Text  →  0/60 MIN
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task4.Button.Label  →  Complete 3 Challenges on any difficulty
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task4.Button.Note  →  Capai level 25 untuk memainkan tantangan.
+👻 CanvasHolder.Canvas.Stage.TasksCard.Page7.List.Rows.Task4.Button.Progress.Content.Text  →  0/3
+   CanvasHolder.Canvas.Stage.FeaturedCard.Title  →  GARY THE SNAIL
+👻 CanvasHolder.Canvas.Stage.FeaturedCard.Showcase.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.FeaturedCard.Showcase.Kind.Content.Text  →  DAY 7 · KEMBALI
+   CanvasHolder.Canvas.Stage.FeaturedCard.Claim.Label  →  TERKUNCI
+   CanvasHolder.Canvas.Stage.Day1.Button.Label  →  DAY 1
+👻 CanvasHolder.Canvas.Stage.Day1.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day1.Button.Date  →  DESEMBER 18
+👻 CanvasHolder.Canvas.Stage.Day1.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day1.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day2.Button.Label  →  DAY 2
+👻 CanvasHolder.Canvas.Stage.Day2.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day2.Button.Date  →  DESEMBER 19
+👻 CanvasHolder.Canvas.Stage.Day2.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day2.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day3.Button.Label  →  DAY 3
+👻 CanvasHolder.Canvas.Stage.Day3.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day3.Button.Date  →  DESEMBER 20
+👻 CanvasHolder.Canvas.Stage.Day3.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day3.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day4.Button.Label  →  DAY 4
+👻 CanvasHolder.Canvas.Stage.Day4.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day4.Button.Date  →  DESEMBER 21
+👻 CanvasHolder.Canvas.Stage.Day4.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day4.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day5.Button.Label  →  DAY 5
+👻 CanvasHolder.Canvas.Stage.Day5.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day5.Button.Date  →  DESEMBER 22
+👻 CanvasHolder.Canvas.Stage.Day5.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day5.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day6.Button.Label  →  DAY 6
+   CanvasHolder.Canvas.Stage.Day6.Button.Today.Content.Text  →  HARI INI
+👻 CanvasHolder.Canvas.Stage.Day6.Button.Date  →  DESEMBER 23
+👻 CanvasHolder.Canvas.Stage.Day6.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day6.Button.Badge.Content.Text  →  TERJUAL HABIS
+   CanvasHolder.Canvas.Stage.Day7.Button.Label  →  DAY 7
+👻 CanvasHolder.Canvas.Stage.Day7.Button.Today.Content.Text  →  HARI INI
+   CanvasHolder.Canvas.Stage.Day7.Button.Date  →  DESEMBER 24
+👻 CanvasHolder.Canvas.Stage.Day7.Button.Stock.Content.Text  →  0 LEFT
+   CanvasHolder.Canvas.Stage.Day7.Button.Badge.Content.Text  →  8J 23M
+   CanvasHolder.Canvas.Stage.Title.Label  →  7 HARI UGC GRATIS
+   CanvasHolder.Canvas.Stage.Title.Shadow  →  7 HARI UGC GRATIS
+   CanvasHolder.Canvas.Stage.CountdownGroup.Countdown.Content.Text  →  8J 23M
+   CanvasHolder.Canvas.Stage.CountdownGroup.Countdown.Content.Day.Content.Text  →  DAY 6 OF 7
+   CanvasHolder.Canvas.Stage.CountdownGroup.Countdown.Content.Next  →  BERIKUTNYA DAY IN
