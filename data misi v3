@@ -1,0 +1,2329 @@
+===== 🗂 SEMUA SYSTEM (101) =====
+AdReward, AdminCommands, AdminPanel, AfkMode, Analytics, Animation, Announcement, Audio, Barrier, Camera, Challenges, Character, CharacterTeleport, Chat, Club, Confirm, Consumable, ContentCheck, CosmeticShop, Cosmetics, Currency, CustomPlayer, Cutscene, DailyPresents, DailyRewards, DailyWins, Discord, Endless, Enemies, ExperienceEvents, FirstDefender, Followers, FreeUGC, Gadgets, Gifting, GlobalBoosts, Haptics, Highlight, HolidayEvent, Index, Input, Interface, Inventory, Leaderboard, Levels, Lighting, LikeGoal, Lobby, Localization, Locomotion, LoyaltyShop, Mastery, Matchmaking, Miscellaneous, ModelStream, Monetization, Mounts, Mystic, NPCDialogue, Nameplate, Notification, Party, PlayTogether, PlayerData, PlayerLevel, PlayerList, PlayerMastery, PlayerProfile, PlayerSettings, PlayerStatistic, Policy, Preview, ProximityPrompt, PurchaseThanks, Quests, QuickPlay, Reward, Rift, RiftMode, RubyShop, SBTDCrossover, SeasonPass, SecretSanta, Serial, Shop, Shortfall, SocialRewards, StatusEffect, Store, Sync, Tooltip, Tower, Transition, TrophyRoad, Tutorial, UI, UIFocus, WeekendEvents, WheelSpin, WorldMap, _STARTUP
+
+===== 📜 MODULE TERKAIT EVENT/QUEST (114) =====
+ReplicatedStorage.src.Shared.Modules.DevExplorer.Permissions
+ReplicatedStorage.src.Systems.AdminCommands.Args.HolidayMomentArg
+ReplicatedStorage.src.Systems.Challenges.ChallengeMapData.ChristmasConch
+ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankEmerald
+ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankGold
+ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankMystical
+ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankRuby
+ReplicatedStorage.src.Systems.DailyPresents.DailyPresentEnums
+ReplicatedStorage.src.Systems.DailyPresents.DailyPresentNet
+ReplicatedStorage.src.Systems.DailyPresents.DailyPresentSlice
+ReplicatedStorage.src.Systems.DailyPresents.DailyPresentToolkit
+ReplicatedStorage.src.Systems.DailyRewards.DailyRewardsNet
+ReplicatedStorage.src.Systems.DailyRewards.DailyRewardsRoot
+ReplicatedStorage.src.Systems.DailyRewards.DailyRewardsSlice
+ReplicatedStorage.src.Systems.DailyRewards.DailyRewardsToolkit
+ReplicatedStorage.src.Systems.DailyRewards.DailyRewardsTopbarController
+ReplicatedStorage.src.Systems.DailyRewards.Stories.StreakLostMenu.story
+ReplicatedStorage.src.Systems.DailyRewards.StreakLostRoot
+ReplicatedStorage.src.Systems.DailyRewards.UI.DailyRewardsMenu
+ReplicatedStorage.src.Systems.DailyRewards.UI.StreakLostMenu
+ReplicatedStorage.src.Systems.DailyRewards.UI.StreakPatty
+ReplicatedStorage.src.Systems.DailyWins.DailyWinsToolkit
+ReplicatedStorage.src.Systems.ExperienceEvents.EventRsvpController
+ReplicatedStorage.src.Systems.FreeUGC.UseFreeUGCQuest
+ReplicatedStorage.src.Systems.Gifting.GiftPickerRoot
+ReplicatedStorage.src.Systems.Gifting.GiftPickerSlice
+ReplicatedStorage.src.Systems.Gifting.GiftingController
+ReplicatedStorage.src.Systems.Gifting.GiftingNet
+ReplicatedStorage.src.Systems.HolidayEvent.HolidayEventGamepadController
+ReplicatedStorage.src.Systems.HolidayEvent.HolidayEventRoot
+ReplicatedStorage.src.Systems.HolidayEvent.HolidayEventSlice
+ReplicatedStorage.src.Systems.HolidayEvent.HolidayEventToolkit
+ReplicatedStorage.src.Systems.HolidayEvent.HolidayToolkit
+ReplicatedStorage.src.Systems.HolidayEvent.Stories.HolidayEventScreen.story
+ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayBoard
+ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayEventScreen
+ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayOddsTile
+ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayOverview
+ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayPrizeArt
+ReplicatedStorage.src.Systems.Lobby.Components.FreeGift_ClientComponent
+ReplicatedStorage.src.Systems.Lobby.UI.LobbyDailyWins
+ReplicatedStorage.src.Systems.Matchmaking.PartySizeRoot
+ReplicatedStorage.src.Systems.Matchmaking.PartySizeSlice
+ReplicatedStorage.src.Systems.Matchmaking.QueuePadParty_ClientClass
+ReplicatedStorage.src.Systems.Matchmaking.Stories.PartySizeMenu.story
+ReplicatedStorage.src.Systems.Matchmaking.UI.PartySizeMenu
+ReplicatedStorage.src.Systems.Matchmaking.UI.PartyTypeCard
+ReplicatedStorage.src.Systems.Matchmaking.UI.PartyTypeCrew
+ReplicatedStorage.src.Systems.Monetization.Function.PassGift
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_ClubGifts
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_DailyPresent
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_DailyWinsRefresh
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_PresentAmmo
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_QuestRefresh
+ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_StreakPreservation
+ReplicatedStorage.src.Systems.Mounts.GiftTank_ClientClass
+ReplicatedStorage.src.Systems.Party.PartyBonusToolkit
+ReplicatedStorage.src.Systems.Party.PartyMenuRoot
+ReplicatedStorage.src.Systems.Party.PartyNet
+ReplicatedStorage.src.Systems.Party.PartyRoot
+ReplicatedStorage.src.Systems.Party.PartySlice
+ReplicatedStorage.src.Systems.Party.PartyStore
+ReplicatedStorage.src.Systems.Party.PartyToolkit
+ReplicatedStorage.src.Systems.Party.Stories.PartyHud.story
+ReplicatedStorage.src.Systems.Party.Stories.PartyMenu.story
+ReplicatedStorage.src.Systems.Party.UI.PartyAvatar
+ReplicatedStorage.src.Systems.Party.UI.PartyHeadshots
+ReplicatedStorage.src.Systems.Party.UI.PartyHud
+ReplicatedStorage.src.Systems.Party.UI.PartyMenu
+ReplicatedStorage.src.Systems.Party.UI.PartyProfileElements
+ReplicatedStorage.src.Systems.Party.UI.PartySlotRow
+ReplicatedStorage.src.Systems.Party.UI.PartyStrip
+ReplicatedStorage.src.Systems.Party.UsePartyMembers
+ReplicatedStorage.src.Systems.PlayTogether.PlayTogetherStore
+ReplicatedStorage.src.Systems.PlayTogether.PlayTogetherToolkit
+ReplicatedStorage.src.Systems.Quests.QuestController
+ReplicatedStorage.src.Systems.Quests.QuestData
+ReplicatedStorage.src.Systems.Quests.QuestEnums
+ReplicatedStorage.src.Systems.Quests.QuestNet
+ReplicatedStorage.src.Systems.Quests.QuestRoot
+ReplicatedStorage.src.Systems.Quests.QuestSlice
+ReplicatedStorage.src.Systems.Quests.QuestToolkit
+ReplicatedStorage.src.Systems.Quests.QuestTypes
+ReplicatedStorage.src.Systems.Quests.Stories..storybook
+ReplicatedStorage.src.Systems.Quests.Stories.QuestScreen.story
+ReplicatedStorage.src.Systems.Quests.UI.QuestBanner
+ReplicatedStorage.src.Systems.Quests.UI.QuestCategoryCard
+ReplicatedStorage.src.Systems.Quests.UI.QuestRewardTile
+ReplicatedStorage.src.Systems.Quests.UI.QuestScreen
+ReplicatedStorage.src.Systems.SBTDCrossover.SBTDQuestLobbyRoot
+ReplicatedStorage.src.Systems.SBTDCrossover.UseSBTDQuest
+ReplicatedStorage.src.Systems.SecretSanta.GiftTankReticleRoot
+ReplicatedStorage.src.Systems.SecretSanta.PresentCannonArt
+ReplicatedStorage.src.Systems.SecretSanta.Stories.GiftTankReticle.story
+ReplicatedStorage.src.Systems.SecretSanta.UI.GiftTankReticle
+ReplicatedStorage.src.Systems.Store.ShopGiftPicker
+ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Idle
+ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Summon
+ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Walk
+ReplicatedStorage.src.Systems.UI.GenericComponents.UI.GiftButton
+ReplicatedStorage.src.Systems.UI.Hooks.UseEventListener
+ReplicatedStorage.src.Systems.UI.Hooks.UseQuestTracker
+ReplicatedStorage.src.Systems.WeekendEvents.UI.WeekendEventMenu
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventController
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.JellyfishJam
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.KrustyKrabRush
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.PlanktonsPlot
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventEnums
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventNet
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventRoot
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventSlice
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventToolkit
+ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventTypes
+
+===== 🎯 ISI DATA (55 module, mesin dilewat) =====
+
+▶ ReplicatedStorage.src.Shared.Modules.DevExplorer.Permissions
+
+▶ ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayBoard
+  = function: 0x974325a54e0b9ae6
+
+▶ ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayOddsTile
+  = function: 0x2fceda88b0ac95ed
+
+▶ ReplicatedStorage.src.Systems.HolidayEvent.UI.HolidayPrizeArt
+
+▶ ReplicatedStorage.src.Systems.Party.PartyStore
+  Actions = {
+  }
+  State = {
+  }
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyAvatar
+  = function: 0x4326f8ae5512e95d
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyHeadshots
+  = function: 0x976fb70b12dc5deb
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyHud
+  = function: 0xc59c781ce0d9f196
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyMenu
+  = function: 0x350c5814e49065a0
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyProfileElements
+  BannerFill = 0 0.0196078 0.705882 0.776471 0 1 0.0235294 0.235294 0.619608 0 
+  MemberFill = 0 0.0705882 0.227451 0.54902 0 1 0.0431373 0.0784314 0.313726 0 
+  Theme = {
+    BoxFill = 0.054902, 0.0705882, 0.25098
+    BoxRim = 0.345098, 0.419608, 0.662745
+    CardFill = 0 0 1 1 0 1 0 0.309804 0.776471 0 
+    CardRim = 0, 0.968627, 1
+    DisplayName = Classic
+    Order = 1
+    PanelFill = 0 0 0.0196078 0.25098 0 1 0 0.282353 0.705882 0 
+    PanelRim = 0.486275, 0.6, 0.933333
+    Rarity = 1
+    ReferenceName = Classic
+    RimShine = false
+    TabFill = 0 0 1 1 0 1 0 0.372549 0.713726 0 
+  }
+  UsernameSheen = 0 0.847059 0.964706 1 0 1 0.623529 0.764706 0.941176 0 
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartySlotRow
+  = function: 0xc2e97b50f00263f6
+
+▶ ReplicatedStorage.src.Systems.Party.UI.PartyStrip
+  Size = 692, 161
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData
+  JellyfishJam = {
+    Description = Earn 1.5x Experience and Power Pearls all weekend, and even more during the evening Jam Session.
+    DisplayName = Jellyfish Jam
+    JamSession = {
+      EndHour = 20
+      Multiplier = 2
+      StartHour = 18
+    }
+    Multipliers = {
+      Experience = 1.5
+      PowerPearls = 1.5
+    }
+    Objectives = {
+      1 = {
+        Description = Survive {Count} Waves
+        Goal = 50
+        Id = SurviveWaves
+        Objective = SurviveWaves
+        Rewards = {
+          1 = {
+            Amount = 150
+            SubType = PowerPearls
+            Type = Currency
+          }
+        }
+      }
+      2 = {
+        Description = Upgrade Towers {Count} Times
+        Goal = 20
+        Id = UpgradeTowers
+        Objective = UpgradeTowers
+        Rewards = {
+          1 = {
+            Amount = 400
+            SubType = Doubloons
+            Type = Currency
+          }
+        }
+      }
+      3 = {
+        Description = Win 1 Match on Hard or Harder
+        Difficulty = Hard
+        Goal = 1
+        Id = WinOnHard
+        Objective = WinOnDifficulty
+        Rewards = {
+          1 = {
+            Amount = 75
+            SubType = Imagination
+            Type = Currency
+          }
+        }
+      }
+      4 = {
+        Description = Complete {Count} Weekend Quests
+        Goal = 3
+        Id = CompleteAll
+        Objective = CompleteAll
+        Rewards = {
+          1 = {
+            Amount = 10
+            SubType = Gems
+            Type = Currency
+          }
+          2 = {
+            Amount = 1
+            SubType = Dance
+            Type = Cosmetic
+          }
+        }
+      }
+    }
+    Order = 2
+    ReferenceName = JellyfishJam
+  }
+  KrustyKrabRush = {
+    Description = Mr. Krabs is paying double! Earn 2x Doubloons from every match.
+    DisplayName = Krusty Krab Rush
+    Multipliers = {
+      Doubloons = 2
+    }
+    Objectives = {
+      1 = {
+        Description = Play {Count} Matches
+        Goal = 5
+        Id = PlayMatches
+        Objective = PlayMatches
+        Rewards = {
+          1 = {
+            Amount = 500
+            SubType = Doubloons
+            Type = Currency
+          }
+        }
+      }
+      2 = {
+        Description = Win {Count} Matches
+        Goal = 3
+        Id = WinMatches
+        Objective = WinMatches
+        Rewards = {
+          1 = {
+            Amount = 150
+            SubType = PowerPearls
+            Type = Currency
+          }
+        }
+      }
+      3 = {
+        Description = Defeat {Count} Enemies
+        Goal = 300
+        Id = DefeatEnemies
+        Objective = DefeatEnemies
+        Rewards = {
+          1 = {
+            Amount = 50
+            SubType = Imagination
+            Type = Currency
+          }
+        }
+      }
+      4 = {
+        Description = Complete {Count} Weekend Quests
+        Goal = 3
+        Id = CompleteAll
+        Objective = CompleteAll
+        Rewards = {
+          1 = {
+            Amount = 10
+            SubType = Gems
+            Type = Currency
+          }
+          2 = {
+            Amount = 1
+            SubType = MrKrabsSuspicious
+            Type = Cosmetic
+          }
+        }
+      }
+    }
+    Order = 1
+    ReferenceName = KrustyKrabRush
+  }
+  PlanktonsPlot = {
+    Description = Plankton is up to something. Earn 2x Imagination from every match.
+    DisplayName = Plankton's Plot
+    Multipliers = {
+      Imagination = 2
+    }
+    Objectives = {
+      1 = {
+        Description = Place {Count} Towers
+        Goal = 40
+        Id = PlaceTowers
+        Objective = PlaceTowers
+        Rewards = {
+          1 = {
+            Amount = 400
+            SubType = Doubloons
+            Type = Currency
+          }
+        }
+      }
+      2 = {
+        Description = Play for 1 Hour
+        Goal = 3600
+        Id = PlayTime
+        Objective = PlayTime
+        Rewards = {
+          1 = {
+            Amount = 150
+            SubType = PowerPearls
+            Type = Currency
+          }
+        }
+      }
+      3 = {
+        Description = Win {Count} Matches Without Taking Damage
+        Goal = 2
+        Id = FlawlessWins
+        Objective = FlawlessWins
+        Rewards = {
+          1 = {
+            Amount = 75
+            SubType = Imagination
+            Type = Currency
+          }
+        }
+      }
+      4 = {
+        Description = Complete {Count} Weekend Quests
+        Goal = 3
+        Id = CompleteAll
+        Objective = CompleteAll
+        Rewards = {
+          1 = {
+            Amount = 10
+            SubType = Gems
+            Type = Currency
+          }
+          2 = {
+            Amount = 1
+            SubType = PlanktonSchemingEye
+            Type = Cosmetic
+          }
+        }
+      }
+    }
+    Order = 3
+    ReferenceName = PlanktonsPlot
+  }
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.JellyfishJam
+  ReferenceName = JellyfishJam
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.KrustyKrabRush
+  ReferenceName = KrustyKrabRush
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventData.PlanktonsPlot
+  ReferenceName = PlanktonsPlot
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventEnums
+  Boosts = {
+    Experience = Experience
+  }
+  ClaimResults = {
+    Busy = Busy
+    Failed = Failed
+    NoEvent = NoEvent
+    NotClaimable = NotClaimable
+    NotLoaded = NotLoaded
+    Pending = Pending
+    RateLimited = RateLimited
+    Success = Success
+    UnknownObjective = UnknownObjective
+  }
+  Events = {
+    JellyfishJam = JellyfishJam
+    KrustyKrabRush = KrustyKrabRush
+    PlanktonsPlot = PlanktonsPlot
+  }
+  RewardTypes = {
+    TowerSkin = TowerSkin
+  }
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.WeekendEventTypes
+  = ⚠ gagal require: nil
+
+▶ ReplicatedStorage.src.Systems.WeekendEvents.UI.WeekendEventMenu
+  = function: 0xc058ef27329155a6
+
+▶ ReplicatedStorage.src.Systems.Matchmaking.QueuePadParty_ClientClass
+  ClassName = QueuePadParty
+
+▶ ReplicatedStorage.src.Systems.Matchmaking.UI.PartySizeMenu
+  = function: 0x36ba414c471e1aac
+
+▶ ReplicatedStorage.src.Systems.Matchmaking.UI.PartyTypeCard
+  = function: 0x0153fe5ecab98063
+
+▶ ReplicatedStorage.src.Systems.Matchmaking.UI.PartyTypeCrew
+  Towers = {
+    1 = SpongeBob
+    2 = Patrick
+    3 = Sandy
+    4 = Squidward
+  }
+
+▶ ReplicatedStorage.src.Systems.Quests.QuestData
+  Daily = {
+    Objectives = {
+      CompleteAll = {
+        SubType = CompleteAll
+        Variations = {
+          1 = {
+            Description = Complete All Daily Quests
+            Goal = 4
+            Rewards = {
+              1 = {
+                Amount = 5
+                SubType = Gems
+                Type = Currency
+              }
+            }
+          }
+        }
+      }
+      DealDamage = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Deal {Count} Damage to Enemies
+            Goal = 250000
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Deal {Count} Damage to Enemies
+            Goal = 350000
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      DefeatEnemies = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Defeat {Count} Enemies
+            Goal = 1000
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Defeat {Count} Enemies
+            Goal = 2000
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayMatches = {
+        SubType = Modes
+        Variations = {
+          1 = {
+            Description = Play {Count} Story Chapters
+            Goal = 3
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Story Chapters
+            Goal = 5
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Play 1 Challenge
+            Goal = 1
+            Metadata = {
+              Mode = Challenge
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Play {Count} Challenges
+            Goal = 2
+            Metadata = {
+              Mode = Challenge
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTeamMatches = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play 1 Multi-Player Match
+            Goal = 1
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Multi-Player Matches
+            Goal = 2
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTime = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play for {Minutes} Minutes
+            Goal = 1800
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play for 1 Hour
+            Goal = 3600
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayWithTower = {
+        SubType = Defenders
+        Variations = {
+          1 = {
+            Description = Play a Match with a Striker Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Striker
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play a Match with a Brawler Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Brawler
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Play a Match with an Assassin Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Assassin
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Play a Match with a Disruptor Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Disruptor
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          5 = {
+            Description = Play a Match with a Trapper Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Trapper
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          6 = {
+            Description = Play a Match with a Booster Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Booster
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+          7 = {
+            Description = Play a Match with a Farm Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Farm
+            }
+            Rewards = {
+              1 = {
+                Amount = 200
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+    }
+    ResetHour = 8
+    Slots = {
+      1 = {
+        1 = Modes
+      }
+      2 = {
+        1 = Combat
+      }
+      3 = {
+        1 = Activity
+      }
+      4 = {
+        1 = Defenders
+      }
+      5 = {
+        1 = CompleteAll
+      }
+    }
+    UnlockedModesOnly = true
+  }
+  Seasonal = {
+    Objectives = {
+      DealDamageWithTower = {
+        SubType = Defenders
+        Variations = {
+          1 = {
+            Description = Deal {Count} Damage with Striker Defenders
+            Goal = 1500000
+            Metadata = {
+              SubRole = Striker
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Deal {Count} Damage with Brawler Defenders
+            Goal = 1500000
+            Metadata = {
+              SubRole = Brawler
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Deal {Count} Damage with Assassin Defenders
+            Goal = 1500000
+            Metadata = {
+              SubRole = Assassin
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Deal {Count} Damage with Disruptor Defenders
+            Goal = 500000
+            Metadata = {
+              SubRole = Disruptor
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          5 = {
+            Description = Deal {Count} Damage with Trapper Defenders
+            Goal = 500000
+            Metadata = {
+              SubRole = Trapper
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          6 = {
+            Description = Deal {Count} Damage with Boosted Defenders
+            Goal = 1500000
+            Metadata = {
+              SubRole = Booster
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          7 = {
+            Description = Deal {Count} Damage with Farm Defenders
+            Goal = 500000
+            Metadata = {
+              SubRole = Farm
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      DefeatEnemiesWithTower = {
+        SubType = Defenders
+        Variations = {
+          1 = {
+            Description = Defeat {Count} Enemies with Striker Defenders
+            Goal = 15000
+            Metadata = {
+              SubRole = Striker
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Defeat {Count} Enemies with Brawler Defenders
+            Goal = 15000
+            Metadata = {
+              SubRole = Brawler
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Defeat {Count} Enemies with Assassin Defenders
+            Goal = 15000
+            Metadata = {
+              SubRole = Assassin
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Defeat {Count} Enemies with Disruptor Defenders
+            Goal = 3000
+            Metadata = {
+              SubRole = Disruptor
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          5 = {
+            Description = Defeat {Count} Enemies with Trapper Defenders
+            Goal = 3000
+            Metadata = {
+              SubRole = Trapper
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          6 = {
+            Description = Defeat {Count} Enemies with Boosted Defenders
+            Goal = 15000
+            Metadata = {
+              SubRole = Booster
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          7 = {
+            Description = Defeat {Count} Enemies with Farm Defenders
+            Goal = 3000
+            Metadata = {
+              SubRole = Farm
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      GainPlayerLevels = {
+        SubType = Progress
+        Variations = {
+          1 = {
+            Description = Gain {Count} Player Levels
+            Goal = 5
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Gain {Count} Player Levels
+            Goal = 10
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Gain {Count} Player Levels
+            Goal = 15
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayAgain = {
+        SubType = Modes
+        Variations = {
+          1 = {
+            Description = Replay {Count} Matches
+            Goal = 10
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayMatches = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play {Count} Matches
+            Goal = 50
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Matches
+            Goal = 100
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTeamMatches = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play {Count} Multi-Player Story Chapters
+            Goal = 5
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Multi-Player Story Chapters
+            Goal = 10
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Play {Count} Multi-Player Challenges
+            Goal = 5
+            Metadata = {
+              Mode = Challenge
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Play {Count} Multi-Player Challenges
+            Goal = 10
+            Metadata = {
+              Mode = Challenge
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTime = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play for {Hours} Hours
+            Goal = 28800
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play for {Hours} Hours
+            Goal = 57600
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayWithTower = {
+        SubType = Defenders
+        Variations = {
+          1 = {
+            Description = Play {Count} Matches with Striker Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Striker
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Matches with Brawler Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Brawler
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Play {Count} Matches with Assassin Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Assassin
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Play {Count} Matches with Disruptor Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Disruptor
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          5 = {
+            Description = Play {Count} Matches with Trapper Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Trapper
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          6 = {
+            Description = Play {Count} Matches with Booster Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Booster
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+          7 = {
+            Description = Play {Count} Matches with Farm Defenders
+            Goal = 10
+            Metadata = {
+              SubRole = Farm
+            }
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      UseAbilities = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Use Abilities {Count} Times
+            Goal = 100
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      UseSupers = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Use Supers {Count} Times
+            Goal = 100
+            Rewards = {
+              1 = {
+                Amount = 1000
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+    }
+    ResetHour = 8
+    Slots = {
+      1 = {
+        1 = Modes
+        2 = Combat
+        3 = Activity
+        4 = Defenders
+        5 = Progress
+      }
+      2 = {
+        1 = Modes
+        2 = Combat
+        3 = Activity
+        4 = Defenders
+        5 = Progress
+      }
+      3 = {
+        1 = Modes
+        2 = Combat
+        3 = Activity
+        4 = Defenders
+        5 = Progress
+      }
+      4 = {
+        1 = Modes
+        2 = Combat
+        3 = Activity
+        4 = Defenders
+        5 = Progress
+      }
+      5 = {
+        1 = Modes
+        2 = Combat
+        3 = Activity
+        4 = Defenders
+        5 = Progress
+      }
+    }
+  }
+  Weekly = {
+    Objectives = {
+      CompleteAll = {
+        SubType = CompleteAll
+        Variations = {
+          1 = {
+            Description = Complete All Weekly Quests
+            Goal = 4
+            Rewards = {
+              1 = {
+                Amount = 25
+                SubType = Gems
+                Type = Currency
+              }
+            }
+          }
+        }
+      }
+      DealDamage = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Deal {Count} Damage to Enemies
+            Goal = 1250000
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Deal {Count} Damage to Enemies
+            Goal = 1750000
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      DefeatEnemies = {
+        SubType = Combat
+        Variations = {
+          1 = {
+            Description = Defeat {Count} Enemies
+            Goal = 5000
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Defeat {Count} Enemies
+            Goal = 10000
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTeamMatches = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play {Count} Multi-Player Matches
+            Goal = 5
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play {Count} Multi-Player Matches
+            Goal = 10
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PlayTime = {
+        SubType = Activity
+        Variations = {
+          1 = {
+            Description = Play for {Hours} Hours
+            Goal = 7200
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Play for {Hours} Hours
+            Goal = 14400
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      PowerUpTowers = {
+        SubType = Defenders
+        Variations = {
+          1 = {
+            Description = Level Up a Striker Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Striker
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Level Up a Brawler Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Brawler
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Level Up an Assassin Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Assassin
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          4 = {
+            Description = Level Up a Disruptor Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Disruptor
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          5 = {
+            Description = Level Up a Trapper Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Trapper
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          6 = {
+            Description = Level Up a Booster Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Booster
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          7 = {
+            Description = Level Up a Farm Defender
+            Goal = 1
+            Metadata = {
+              SubRole = Farm
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+        }
+      }
+      SurviveWaves = {
+        SubType = Modes
+        Variations = {
+          1 = {
+            Description = Survive {Count} Story Waves
+            Goal = 250
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          2 = {
+            Description = Survive {Count} Story Waves
+            Goal = 500
+            Metadata = {
+              Mode = Story
+            }
+            Rewards = {
+              1 = {
+                Amount = 500
+                Type = SeasonalTokens
+              }
+            }
+          }
+          3 = {
+            Description = Survive {Count} Challenge Waves
+            Goal = 75
+            Metadata = {
+              Mode = Challenge
+            }
+            Rewards = {
+              … (dipotong)
+            }
+          }
+          … (dipotong)
+        }
+      }
+    }
+    … (dipotong)
+  }
+
+▶ ReplicatedStorage.src.Systems.Quests.QuestEnums
+  Categories = {
+    Daily = Daily
+    Seasonal = Seasonal
+    Weekly = Weekly
+  }
+  ClaimResults = {
+    Busy = Busy
+    Failed = Failed
+    NotClaimable = NotClaimable
+    NotLoaded = NotLoaded
+    Pending = Pending
+    RateLimited = RateLimited
+    Success = Success
+    UnknownQuest = UnknownQuest
+  }
+  Modes = {
+    Challenge = Challenge
+    Endless = Endless
+    Story = Story
+  }
+  Objectives = {
+    AfkTime = AfkTime
+    CompleteAll = CompleteAll
+    DealDamage = DealDamage
+    DealDamageWithTower = DealDamageWithTower
+    DefeatEnemies = DefeatEnemies
+    DefeatEnemiesWithTower = DefeatEnemiesWithTower
+    FlawlessWins = FlawlessWins
+    GainPlayerLevels = GainPlayerLevels
+    MaxUpgradeTowers = MaxUpgradeTowers
+    PlaceTowers = PlaceTowers
+    PlayAgain = PlayAgain
+    PlayDifferentChapters = PlayDifferentChapters
+    PlayMatches = PlayMatches
+    PlayTeamMatches = PlayTeamMatches
+    PlayTime = PlayTime
+    PlayWithTower = PlayWithTower
+    PowerUpTowers = PowerUpTowers
+    SpendDoubloons = SpendDoubloons
+    SurviveWaves = SurviveWaves
+    UpgradeTowers = UpgradeTowers
+    UseAbilities = UseAbilities
+    UseSupers = UseSupers
+    WinMatches = WinMatches
+    WinOnDifficulty = WinOnDifficulty
+    WinSeasonChapters = WinSeasonChapters
+  }
+  Statuses = {
+    Claimable = Claimable
+    Claimed = Claimed
+    Incomplete = Incomplete
+  }
+  SubTypes = {
+    Activity = Activity
+    Combat = Combat
+    CompleteAll = CompleteAll
+    Defenders = Defenders
+    Modes = Modes
+    Progress = Progress
+  }
+
+▶ ReplicatedStorage.src.Systems.Quests.QuestTypes
+  = ⚠ gagal require: nil
+
+▶ ReplicatedStorage.src.Systems.Quests.Stories..storybook
+  groupRoots = false
+  name = Quests
+  storyRoots = {
+    1 = Stories
+  }
+
+▶ ReplicatedStorage.src.Systems.Quests.UI.QuestBanner
+  = function: 0x6fe819b4002b9b68
+
+▶ ReplicatedStorage.src.Systems.Quests.UI.QuestCategoryCard
+  = function: 0x0de31078770199b9
+
+▶ ReplicatedStorage.src.Systems.Quests.UI.QuestRewardTile
+  = function: 0xf2f4b789b6c6ba2b
+
+▶ ReplicatedStorage.src.Systems.Mounts.GiftTank_ClientClass
+  ClassName = GiftTank
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_ClubGifts
+  1 = {
+    BaseData = {
+      Description = A month of {Club}'s rewards and perks.~Club=Defender's League
+      DisplayName = {Club} (1 month)~Club=Defender's League
+      Giftable = true
+      Id = 3738593845
+      IsPass = false
+      Metadata = {
+        Club = DefendersLeague
+      }
+      ReferenceName = ClubGiftDefendersLeague
+    }
+  }
+  2 = {
+    BaseData = {
+      Description = A month of {Club}'s rewards and perks.~Club=Collector's Club
+      DisplayName = {Club} (1 month)~Club=Collector's Club
+      Giftable = true
+      Id = 3738593866
+      IsPass = false
+      Metadata = {
+        Club = CollectorsClub
+      }
+      ReferenceName = ClubGiftCollectorsClub
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_DailyPresent
+  1 = {
+    BaseData = {
+      Description = A Daily Present you missed. It gives an item you don't own yet.
+      DisplayName = Daily Present
+      Id = 3747260521
+      IsPass = false
+      ReferenceName = DailyPresent
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_DailyWinsRefresh
+  1 = {
+    BaseData = {
+      Description = Get all your Daily Wins back now.
+      DisplayName = Daily Wins Refresh (1st)
+      Id = 3734054104
+      IsPass = false
+      Metadata = {
+        Step = 1
+      }
+      ReferenceName = DailyWinsRefresh1
+    }
+  }
+  2 = {
+    BaseData = {
+      Description = Get all your Daily Wins back now.
+      DisplayName = Daily Wins Refresh (2nd)
+      Id = 3734054108
+      IsPass = false
+      Metadata = {
+        Step = 2
+      }
+      ReferenceName = DailyWinsRefresh2
+    }
+  }
+  3 = {
+    BaseData = {
+      Description = Get all your Daily Wins back now.
+      DisplayName = Daily Wins Refresh (3rd+)
+      Id = 3734054112
+      IsPass = false
+      Metadata = {
+        Step = 3
+      }
+      ReferenceName = DailyWinsRefresh3
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_PresentAmmo
+  1 = {
+    BaseData = {
+      Description = {Free} free! Each one shoots a present at another player.Free=1
+      DisplayName = {Amount} Present AmmoAmount=5
+      Giftable = false
+      Id = 3747260618
+      Image = rbxassetid://137827821128170
+      IsPass = false
+      Metadata = {
+        Amount = 5
+        Free = 1
+      }
+      ReferenceName = PresentAmmo5
+    }
+  }
+  2 = {
+    BaseData = {
+      Description = {Free} free! Each one shoots a present at another player.Free=10
+      DisplayName = {Amount} Present AmmoAmount=25
+      Giftable = false
+      Id = 3747260635
+      Image = rbxassetid://118481823540278
+      IsPass = false
+      Metadata = {
+        Amount = 25
+        Free = 10
+      }
+      ReferenceName = PresentAmmo25
+    }
+  }
+  3 = {
+    BaseData = {
+      Description = {Free} free! Each one shoots a present at another player.Free=25
+      DisplayName = {Amount} Present AmmoAmount=50
+      Giftable = false
+      Id = 3747260654
+      Image = rbxassetid://91399542278295
+      IsPass = false
+      Metadata = {
+        Amount = 50
+        Free = 25
+      }
+      ReferenceName = PresentAmmo50
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_QuestRefresh
+  1 = {
+    BaseData = {
+      Description = New daily quests now, once all of yours are complete.
+      DisplayName = Daily Quest Refresh
+      Id = 3734053983
+      IsPass = false
+      Metadata = {
+        Category = Daily
+      }
+      ReferenceName = DailyQuestRefresh
+    }
+  }
+  2 = {
+    BaseData = {
+      Description = New weekly quests now, once all of yours are complete.
+      DisplayName = Weekly Quest Refresh
+      Id = 3734053987
+      IsPass = false
+      Metadata = {
+        Category = Weekly
+      }
+      ReferenceName = WeeklyQuestRefresh
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.MonetizationItemData.MonetizationItems_StreakPreservation
+  1 = {
+    BaseData = {
+      Description = Get your lost {Days} day Daily Login streak back.Days=1-6
+      DisplayName = Streak Preservation ({Days} Days)Days=1-6
+      Id = 3734054114
+      IsPass = false
+      Metadata = {
+        FromDay = 1
+        ToDay = 6
+      }
+      ReferenceName = StreakPreservation1
+    }
+  }
+  2 = {
+    BaseData = {
+      Description = Get your lost {Days} day Daily Login streak back.Days=7-13
+      DisplayName = Streak Preservation ({Days} Days)Days=7-13
+      Id = 3734054120
+      IsPass = false
+      Metadata = {
+        FromDay = 7
+        ToDay = 13
+      }
+      ReferenceName = StreakPreservation7
+    }
+  }
+  3 = {
+    BaseData = {
+      Description = Get your lost {Days} day Daily Login streak back.Days=14-29
+      DisplayName = Streak Preservation ({Days} Days)Days=14-29
+      Id = 3734054126
+      IsPass = false
+      Metadata = {
+        FromDay = 14
+        ToDay = 29
+      }
+      ReferenceName = StreakPreservation14
+    }
+  }
+  4 = {
+    BaseData = {
+      Description = Get your lost {Days} day Daily Login streak back.Days=30-59
+      DisplayName = Streak Preservation ({Days} Days)Days=30-59
+      Id = 3734054165
+      IsPass = false
+      Metadata = {
+        FromDay = 30
+        ToDay = 59
+      }
+      ReferenceName = StreakPreservation30
+    }
+  }
+  5 = {
+    BaseData = {
+      Description = Get your lost {Days} day Daily Login streak back.Days=60+
+      DisplayName = Streak Preservation ({Days} Days)Days=60+
+      Id = 3734054168
+      IsPass = false
+      Metadata = {
+        FromDay = 60
+      }
+      ReferenceName = StreakPreservation60
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.Monetization.Function.PassGift
+
+▶ ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankEmerald
+  Source = Mystic Shop
+
+▶ ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankGold
+  Source = Mystic Shop
+
+▶ ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankMystical
+  Source = Mystic Shop
+
+▶ ReplicatedStorage.src.Systems.Cosmetics.MountData.Mount_GiftTankRuby
+  Source = Mystic Shop
+
+▶ ReplicatedStorage.src.Systems.Store.ShopGiftPicker
+
+▶ ReplicatedStorage.src.Systems.SecretSanta.PresentCannonArt
+
+▶ ReplicatedStorage.src.Systems.SecretSanta.UI.GiftTankReticle
+  = function: 0x154514329752788c
+
+▶ ReplicatedStorage.src.Systems.DailyPresents.DailyPresentEnums
+  DayStates = {
+    Missed = Missed
+    Opened = Opened
+    Ready = Ready
+    Today = Today
+    Upcoming = Upcoming
+  }
+  OpenResults = {
+    Busy = Busy
+    Failed = Failed
+    NoEvent = NoEvent
+    NotLoaded = NotLoaded
+    NotReady = NotReady
+    Pending = Pending
+    RateLimited = RateLimited
+    Success = Success
+  }
+
+▶ ReplicatedStorage.src.Systems.DailyRewards.UI.DailyRewardsMenu
+  = function: 0x7c31f6e8486e2fd1
+
+▶ ReplicatedStorage.src.Systems.DailyRewards.UI.StreakLostMenu
+  = function: 0x7fcf8f4070c810b7
+
+▶ ReplicatedStorage.src.Systems.DailyRewards.UI.StreakPatty
+  = function: 0x1be382914bce9619
+
+▶ ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Idle
+  Attributes = {
+    Note = Baked for Patrick_PatsFirstChristmas by RigTools BakeDropSave at drop-to-repo scale 0.7500.
+    Source = SD - Asset Drop v1061 (2026-12-11), Approved/Towers/Defenders/Patrick/Pat's 1st Christmas.AnimSaves.Idle
+  }
+  Bones = {
+    1 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm
+    2 = Body/Root/LeftUpLeg/LeftLeg/LeftFoot
+    3 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm
+    4 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm/LeftHand
+    5 = Body/Root/LeftUpLeg/LeftLeg
+    6 = Body/Root/Spine/Spine1/Spine2/LeftShoulder
+    7 = Body/Root/LeftUpLeg
+    8 = Body/Root/Spine/Spine1/Spine2/Neck
+    9 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm
+    10 = Body/Root/RightUpLeg/RightLeg/RightFoot
+    11 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm
+    12 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm/RightHand
+    13 = Body/Root/RightUpLeg/RightLeg
+    14 = Body/Root/Spine/Spine1/Spine2/RightShoulder
+    15 = Body/Root/RightUpLeg
+    16 = Body/Root
+    17 = Body/Root/Spine
+    18 = Body/Root/Spine/Spine1
+    19 = Body/Root/Spine/Spine1/Spine2
+  }
+  DisplayName = Patrick_PatsFirstChristmas_Idle
+  Group = Patrick
+  Length = 2
+  Loop = true
+  Markers = {
+  }
+  Poses = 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
+
+  Priority = Action
+  ReferenceName = Patrick_PatsFirstChristmas_Idle
+  Source = Assets/Animations/Towers/Patrick/PatsFirstChristmas/Idle.rbxm
+
+▶ ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Summon
+  Attributes = {
+    Note = Baked for Patrick_PatsFirstChristmas by RigTools BakeDropSave at drop-to-repo scale 0.7500, with Patrick_Summon's markers, retimed so its touchdown at 0.27 s lands on the Impact marker.
+    Source = SD - Asset Drop v1061 (2026-12-11), Approved/Towers/Defenders/Patrick/Pat's 1st Christmas.AnimSaves.Summon
+  }
+  Bones = {
+    1 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm
+    2 = Body/Root/LeftUpLeg/LeftLeg/LeftFoot
+    3 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm
+    4 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm/LeftHand
+    5 = Body/Root/LeftUpLeg/LeftLeg
+    6 = Body/Root/Spine/Spine1/Spine2/LeftShoulder
+    7 = Body/Root/LeftUpLeg
+    8 = Body/Root/Spine/Spine1/Spine2/Neck
+    9 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm
+    10 = Body/Root/RightUpLeg/RightLeg/RightFoot
+    11 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm
+    12 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm/RightHand
+    13 = Body/Root/RightUpLeg/RightLeg
+    14 = Body/Root/Spine/Spine1/Spine2/RightShoulder
+    15 = Body/Root/RightUpLeg
+    16 = Body/Root
+    17 = Body/Root/Spine
+    18 = Body/Root/Spine/Spine1
+    19 = Body/Root/Spine/Spine1/Spine2
+  }
+  DisplayName = Patrick_PatsFirstChristmas_Summon
+  Group = Patrick
+  Length = 2.1
+  Loop = false
+  Markers = {
+    1 = {
+      Name = Impact
+      Time = 0.6333
+      Value = 
+    }
+    2 = {
+      Name = Pump
+      Time = 1.2
+      Value = 
+    }
+  }
+  Poses = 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
+0t3mXq1Mo7DieD8Qi92ruW3vEgJhqbcy0v8=
+
+  Priority = Action
+  ReferenceName = Patrick_PatsFirstChristmas_Summon
+  Source = Assets/Animations/Towers/Patrick/PatsFirstChristmas/Summon.rbxm
+
+▶ ReplicatedStorage.src.Systems.Tower.TowerClips.Patrick.Patrick_PatsFirstChristmas_Walk
+  Attributes = {
+    Note = Baked for Patrick_PatsFirstChristmas by RigTools BakeDropSave at drop-to-repo scale 0.7500.
+    Source = SD - Asset Drop v1061 (2026-12-11), Approved/Towers/Defenders/Patrick/Pat's 1st Christmas.AnimSaves.Walk
+  }
+  Bones = {
+    1 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm
+    2 = Body/Root/LeftUpLeg/LeftLeg/LeftFoot
+    3 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm
+    4 = Body/Root/Spine/Spine1/Spine2/LeftShoulder/LeftArm/LeftForeArm/LeftHand
+    5 = Body/Root/LeftUpLeg/LeftLeg
+    6 = Body/Root/Spine/Spine1/Spine2/LeftShoulder
+    7 = Body/Root/LeftUpLeg
+    8 = Body/Root/Spine/Spine1/Spine2/Neck
+    9 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm
+    10 = Body/Root/RightUpLeg/RightLeg/RightFoot
+    11 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm
+    12 = Body/Root/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm/RightHand
+    13 = Body/Root/RightUpLeg/RightLeg
+    14 = Body/Root/Spine/Spine1/Spine2/RightShoulder
+    15 = Body/Root/RightUpLeg
+    16 = Body/Root
+    17 = Body/Root/Spine
+    18 = Body/Root/Spine/Spine1
+    19 = Body/Root/Spine/Spine1/Spine2
+  }
+  DisplayName = Patrick_PatsFirstChristmas_Walk
+  Group = Patrick
+  Length = 1.0333
+  Loop = true
+  Markers = {
+  }
+  Poses = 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
+
+  Priority = Action
+  ReferenceName = Patrick_PatsFirstChristmas_Walk
+  Source = Assets/Animations/Towers/Patrick/PatsFirstChristmas/Walk.rbxm
+
+▶ ReplicatedStorage.src.Systems.Challenges.ChallengeMapData.ChristmasConch
+  BaseHealth = 150
+  Condition = Snowstorm
+  DisplayName = Frosty Fields
+  GoldPerRound = 200
+  HealthFactor = 0.9333333333333332
+  Holiday = true
+  Lanes = {
+    Hard = {
+      1 = 1
+      2 = 2
+      3 = 3
+    }
+    Nightmare = {
+      1 = 1
+      2 = 2
+      3 = 3
+    }
+    Normal = {
+      1 = 1
+      2 = 2
+      3 = 3
+    }
+  }
+  Layouts = {
+    1 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.1
+      PathModel = Challenges.Christmas.1
+    }
+    2 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.2
+      PathModel = Challenges.Christmas.2
+    }
+    3 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.3
+      PathModel = Challenges.Christmas.3
+    }
+    4 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.4
+      PathModel = Challenges.Christmas.4
+    }
+    5 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.5
+      PathModel = Challenges.Christmas.5
+    }
+    6 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.6
+      PathModel = Challenges.Christmas.6
+    }
+    7 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.7
+      PathModel = Challenges.Christmas.7
+    }
+    8 = {
+      MapModel = Challenges.Christmas
+      PathCosmetics = Challenges.Christmas.8
+      PathModel = Challenges.Christmas.8
+    }
+  }
+  Order = 2
+  RecommendedPower = {
+    Hard = 42
+    Nightmare = 50
+    Normal = 22
+  }
+  ReferenceName = ChristmasConch
+  RoadOpenWaves = {
+    Road2 = 3
+    Road3 = 6
+  }
+  StartingGold = 2000
+  WaveSets = {
+    Bosses = {
+      Hard = ChristmasConch_Bosses.Hard
+      Nightmare = ChristmasConch_Bosses.Nightmare
+      Normal = ChristmasConch_Bosses.Normal
+    }
+    Flying = {
+      Hard = ChristmasConch_Flying.Hard
+      Nightmare = ChristmasConch_Flying.Nightmare
+      Normal = ChristmasConch_Flying.Normal
+    }
+    Ground = {
+      Hard = ChristmasConch_Ground.Hard
+      Nightmare = ChristmasConch_Ground.Nightmare
+      Normal = ChristmasConch_Ground.Normal
+    }
+    Groups = {
+      Hard = ChristmasConch_Groups.Hard
+      Nightmare = ChristmasConch_Groups.Nightmare
+      Normal = ChristmasConch_Groups.Normal
+    }
+    Heavy = {
+      Hard = ChristmasConch_Heavy.Hard
+      Nightmare = ChristmasConch_Heavy.Nightmare
+      Normal = ChristmasConch_Heavy.Normal
+    }
+  }
+  WinRewards = {
+    1 = {
+      Amount = 80
+      SubType = Doubloons
+      Type = Currency
+    }
+    2 = {
+      Amount = 24
+      SubType = PowerPearls
+      Type = Currency
+    }
+    3 = {
+      Amount = 55
+      SubType = Imagination
+      Type = Currency
+    }
+    4 = {
+      Amount = 40
+      Type = Experience
+    }
+  }
+
+▶ ReplicatedStorage.src.Systems.PlayTogether.PlayTogetherStore
+  Actions = {
+  }
+  State = {
+  }
+
+▶ ReplicatedStorage.src.Systems.Lobby.UI.LobbyDailyWins
+  = function: 0xe7745b71d3814d86
+
+===== 🖼 TEKS GUI (day / quest / present) =====
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.InputAction.MobileActionsButtons.MobileButton_PresentCannonFire.Face.DimGroup.Content.ActionLabel  →  Send Present (0 left)
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Title  →  DAY 7 TASKS
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page1.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page2.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page3.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page4.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page5.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page6.List.LockedNotice.Label  →  UNLOCKS IN 0M 0D
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.TasksCard.Page7.List.LockedNotice.Label  →  UNLOCKS IN 8J 28M
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.FeaturedCard.Showcase.Kind.Content.Text  →  DAY 7 · KEMBALI
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day1.Button.Label  →  DAY 1
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day2.Button.Label  →  DAY 2
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day3.Button.Label  →  DAY 3
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day4.Button.Label  →  DAY 4
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day5.Button.Label  →  DAY 5
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day6.Button.Label  →  DAY 6
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.Day7.Button.Label  →  DAY 7
+Players.ckstudio_roblox2.PlayerGui.ROOT_UI.Full.FreeUGCScreen.CanvasHolder.Canvas.Stage.CountdownGroup.Countdown.Content.Day.Content.Text  →  DAY 6 OF 7
