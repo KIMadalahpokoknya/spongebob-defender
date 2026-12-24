@@ -1,0 +1,2441 @@
+===== 📦 MODULE (114) =====
+
+▶ ReplicatedStorage.src.Packages._Index.elttob_fusion@0.3.0.fusion.Instances.OnEvent
+  = function: 0xb61c49b082608c15
+
+▶ ReplicatedStorage.src.Packages._Index.xoifaii_ledger@7.3.1.ledger.Roblox.Requests
+
+▶ ReplicatedStorage.src.Packages._Index.xoifaii_ledger@7.3.1.ledger.Shared.Events
+
+▶ ReplicatedStorage.src.Packages._Index.xoifaii_ledger@7.3.1.ledger.Features.Trades.Call.Requests
+
+▶ ReplicatedStorage.src.Systems.Challenges.ChallengeMapData
+  BoatingSchool = {
+    BaseHealth = 150
+    Condition = StudentDrivers
+    DisplayName = Boating School
+    GoldPerRound = 150
+    Lanes = {
+      Hard = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+      Nightmare = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+      Normal = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+    }
+    Layouts = {
+      1 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.1
+        PathModel = Challenges.BoatingSchool.1
+      }
+      2 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.2
+        PathModel = Challenges.BoatingSchool.2
+      }
+      3 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.3
+        PathModel = Challenges.BoatingSchool.3
+      }
+      4 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.4
+        PathModel = Challenges.BoatingSchool.4
+      }
+      5 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.5
+        PathModel = Challenges.BoatingSchool.5
+      }
+      6 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.6
+        PathModel = Challenges.BoatingSchool.6
+      }
+      7 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.7
+        PathModel = Challenges.BoatingSchool.7
+      }
+      8 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.8
+        PathModel = Challenges.BoatingSchool.8
+      }
+      9 = {
+        MapModel = Challenges.BoatingSchool
+        PathCosmetics = Challenges.BoatingSchool.9
+        PathModel = Challenges.BoatingSchool.9
+      }
+    }
+    Order = 1
+    RecommendedPower = {
+      Hard = 42
+      Nightmare = 50
+      Normal = 22
+    }
+    ReferenceName = BoatingSchool
+    RoadOpenWaves = {
+      Road2 = 4
+      Road3 = 7
+    }
+    StartingGold = 1500
+    WaveSets = {
+      Bosses = {
+        Hard = BoatingSchool_Bosses.Hard
+        Nightmare = BoatingSchool_Bosses.Nightmare
+        Normal = BoatingSchool_Bosses.Normal
+      }
+      Flying = {
+        Hard = BoatingSchool_Flying.Hard
+        Nightmare = BoatingSchool_Flying.Nightmare
+        Normal = BoatingSchool_Flying.Normal
+      }
+      Ground = {
+        Hard = BoatingSchool_Ground.Hard
+        Nightmare = BoatingSchool_Ground.Nightmare
+        Normal = BoatingSchool_Ground.Normal
+      }
+      Groups = {
+        Hard = BoatingSchool_Groups.Hard
+        Nightmare = BoatingSchool_Groups.Nightmare
+        Normal = BoatingSchool_Groups.Normal
+      }
+      Heavy = {
+        Hard = BoatingSchool_Heavy.Hard
+        Nightmare = BoatingSchool_Heavy.Nightmare
+        Normal = BoatingSchool_Heavy.Normal
+      }
+    }
+    WinRewards = {
+      1 = {
+        Amount = 80
+        SubType = Doubloons
+        Type = Currency
+      }
+      2 = {
+        Amount = 24
+        SubType = PowerPearls
+        Type = Currency
+      }
+      3 = {
+        Amount = 55
+        SubType = Imagination
+        Type = Currency
+      }
+      4 = {
+        Amount = 40
+        Type = Experience
+      }
+    }
+  }
+  ChristmasConch = {
+    BaseHealth = 150
+    Condition = Snowstorm
+    DisplayName = Frosty Fields
+    GoldPerRound = 200
+    HealthFactor = 0.9333333333333332
+    Holiday = true
+    Lanes = {
+      Hard = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+      Nightmare = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+      Normal = {
+        1 = 1
+        2 = 2
+        3 = 3
+      }
+    }
+    Layouts = {
+      1 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.1
+        PathModel = Challenges.Christmas.1
+      }
+      2 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.2
+        PathModel = Challenges.Christmas.2
+      }
+      3 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.3
+        PathModel = Challenges.Christmas.3
+      }
+      4 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.4
+        PathModel = Challenges.Christmas.4
+      }
+      5 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.5
+        PathModel = Challenges.Christmas.5
+      }
+      6 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.6
+        PathModel = Challenges.Christmas.6
+      }
+      7 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.7
+        PathModel = Challenges.Christmas.7
+      }
+      8 = {
+        MapModel = Challenges.Christmas
+        PathCosmetics = Challenges.Christmas.8
+        PathModel = Challenges.Christmas.8
+      }
+    }
+    Order = 2
+    RecommendedPower = {
+      Hard = 42
+      Nightmare = 50
+      Normal = 22
+    }
+    ReferenceName = ChristmasConch
+    RoadOpenWaves = {
+      Road2 = 3
+      Road3 = 6
+    }
+    StartingGold = 2000
+    WaveSets = {
+      Bosses = {
+        Hard = ChristmasConch_Bosses.Hard
+        Nightmare = ChristmasConch_Bosses.Nightmare
+        Normal = ChristmasConch_Bosses.Normal
+      }
+      Flying = {
+        Hard = ChristmasConch_Flying.Hard
+        Nightmare = ChristmasConch_Flying.Nightmare
+        Normal = ChristmasConch_Flying.Normal
+      }
+      Ground = {
+        Hard = ChristmasConch_Ground.Hard
+        Nightmare = ChristmasConch_Ground.Nightmare
+        Normal = ChristmasConch_Ground.Normal
+      }
+      Groups = {
+        Hard = ChristmasConch_Groups.Hard
+        Nightmare = ChristmasConch_Groups.Nightmare
+        Normal = ChristmasConch_Groups.Normal
+      }
+      Heavy = {
+        Hard = ChristmasConch_Heavy.Hard
+        Nightmare = ChristmasConch_Heavy.Nightmare
+        Normal = ChristmasConch_Heavy.Normal
+      }
+    }
+    WinRewards = {
+      1 = {
+        Amount = 80
+        SubType = Doubloons
+        Type = Currency
+      }
+      2 = {
+        Amount = 24
+        SubType = PowerPearls
+        Type = Currency
+      }
+      3 = {
+        Amount = 55
+        SubType = Imagination
+        Type = Currency
+      }
+      4 = {
+        Amount = 40
+        Type = Experience
+      }
+    }
+  }
+  RiftBoatingSchool = {
+    DisplayName = Boating School
+    Hard = {
+      BaseHealth = 100
+      GoldPerRound = 300
+      StartingGold = 1200
+      Waves = {
+        1 = {
+          Groups = {
+            1 = {
+              Amount = 2
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 2
+              DelayUntilSpawn = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 8
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 2
+              DelayUntilSpawn = 14
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 1
+        }
+        10 = {
+          Groups = {
+            1 = {
+              Amount = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 287
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 6
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1148
+              PathId = 2
+              SpawnInterval = 3
+            }
+            4 = {
+              Amount = 4
+              DelayUntilSpawn = 9
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 287
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 10.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = PlanktonGuardianRobot
+              KillRewards = {
+                …
+              }
+              MaxHealth = 3076
+              PathId = 1
+              SpawnInterval = 1
+              SpawnShields = {
+                …
+              }
+            }
+            7 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1291
+              PathId = 2
+              SpawnInterval = 4
+            }
+            8 = {
+              Amount = 3
+              DelayUntilSpawn = 23
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 143
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            9 = {
+              Amount = 2
+              DelayUntilSpawn = 34
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 10
+        }
+        11 = {
+          Groups = {
+            1 = {
+              Amount = 4
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              PathId = 1
+              SpawnInterval = 0.7
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 1
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 310
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 3
+              DelayUntilSpawn = 5
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              OtherEffects = {
+                …
+              }
+              PathId = 2
+              SpawnInterval = 0.5
+            }
+            4 = {
+              Amount = 3
+              DelayUntilSpawn = 9
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 232
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            5 = {
+              Amount = 5
+              DelayUntilSpawn = 11
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 310
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 16
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              OtherEffects = {
+                …
+              }
+              PathId = 1
+              SpawnInterval = 0.5
+            }
+            7 = {
+              Amount = 3
+              DelayUntilSpawn = 21
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              PathId = 2
+              SpawnInterval = 0.7
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 21.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 232
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 11
+        }
+        12 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1506
+              PathId = 2
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 251
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 5.5
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1506
+              PathId = 2
+              SpawnInterval = 4
+            }
+            4 = {
+              Amount = 5
+              DelayUntilSpawn = 10
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 335
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 502
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            6 = {
+              Amount = 4
+              DelayUntilSpawn = 15
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 335
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            7 = {
+              Amount = 3
+              DelayUntilSpawn = 20
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 335
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 24.5
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 167
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            9 = {
+              Amount = 3
+              DelayUntilSpawn = 30.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 251
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 12
+        }
+        13 = {
+          Groups = {
+            1 = {
+              Amount = 5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 360
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 4
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 270
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 6
+              DelayUntilSpawn = 8
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 360
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 6
+              DelayUntilSpawn = 11
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 360
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 6
+              DelayUntilSpawn = 18
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 360
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            6 = {
+              Amount = 2
+              DelayUntilSpawn = 20
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 180
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            7 = {
+              Amount = 5
+              DelayUntilSpawn = 20
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 360
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 28.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 270
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 13
+        }
+        14 = {
+          Groups = {
+            1 = {
+              Amount = 2
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1539
+              PathId = 1
+              SpawnInterval = 3
+            }
+            2 = {
+              Amount = 5
+              DelayUntilSpawn = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 385
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 12
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 308
+              OtherEffects = {
+                …
+              }
+              PathId = 1
+              SpawnInterval = 0.5
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1539
+              PathId = 1
+              SpawnInterval = 3
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 15
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 577
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 16
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 385
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            7 = {
+              Amount = 3
+              DelayUntilSpawn = 16.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 289
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 14
+        }
+        15 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = FlyingDutchman
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2049
+              PathId = 1
+              SpawnInterval = 4
+            }
+            10 = {
+              Amount = 3
+              DelayUntilSpawn = 22
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 205
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+            11 = {
+              Amount = 3
+              DelayUntilSpawn = 32
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 307
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 2
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 410
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 3
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1844
+              PathId = 2
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 8
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1844
+              PathId = 2
+              SpawnInterval = 4
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 12
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1844
+              PathId = 1
+              SpawnInterval = 4
+            }
+            6 = {
+              Amount = 1
+              DelayUntilSpawn = 12
+              Enemy = FlyingDutchman
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2049
+              PathId = 2
+              SpawnInterval = 4
+            }
+            7 = {
+              Amount = 1
+              DelayUntilSpawn = 18
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 615
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            8 = {
+              Amount = 5
+              DelayUntilSpawn = 20.5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 410
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            9 = {
+              Amount = 3
+              DelayUntilSpawn = 21
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 410
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 15
+        }
+        16 = {
+          Groups = {
+            1 = {
+              Amount = 4
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 340
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            2 = {
+              Amount = 5
+              DelayUntilSpawn = 3
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 453
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 6
+              DelayUntilSpawn = 7
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 453
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 4
+              DelayUntilSpawn = 13
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 453
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 3
+              DelayUntilSpawn = 13
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 227
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 13.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 340
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            7 = {
+              Amount = 4
+              DelayUntilSpawn = 18
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 340
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            8 = {
+              Amount = 6
+              DelayUntilSpawn = 20
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 453
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            9 = {
+              Amount = 3
+              DelayUntilSpawn = 21.5
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 227
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 16
+        }
+        17 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2254
+              PathId = 2
+              SpawnInterval = 4
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 376
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 9.5
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 751
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            4 = {
+              Amount = 3
+              DelayUntilSpawn = 10
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 401
+              PathId = 1
+              SpawnInterval = 0.7
+            }
+            5 = {
+              Amount = 2
+              DelayUntilSpawn = 10
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2004
+              PathId = 2
+              SpawnInterval = 3
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 11
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 401
+              OtherEffects = {
+                …
+              }
+              PathId = 1
+              SpawnInterval = 0.5
+            }
+            7 = {
+              Amount = 5
+              DelayUntilSpawn = 18
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 501
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 4
+              DelayUntilSpawn = 21
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 501
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            9 = {
+              Amount = 2
+              DelayUntilSpawn = 30
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 250
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 17
+        }
+        18 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2428
+              PathId = 1
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            10 = {
+              Amount = 5
+              DelayUntilSpawn = 26
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 540
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 6
+              DelayUntilSpawn = 3
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 540
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 5.5
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2428
+              PathId = 1
+              SpawnInterval = 4
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 11
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2428
+              PathId = 1
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            5 = {
+              Amount = 4
+              DelayUntilSpawn = 13
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 270
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 13.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 405
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            7 = {
+              Amount = 5
+              DelayUntilSpawn = 19
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 540
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 21
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 432
+              OtherEffects = {
+                …
+              }
+              PathId = 2
+              SpawnInterval = 0.5
+            }
+            9 = {
+              Amount = 1
+              DelayUntilSpawn = 22
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2159
+              PathId = 1
+              SpawnInterval = 3
+            }
+          }
+          Wave = 18
+        }
+        19 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 864
+              PathId = 1
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            10 = {
+              Amount = 5
+              DelayUntilSpawn = 20.4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 576
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            11 = {
+              Amount = 1
+              DelayUntilSpawn = 21
+              Enemy = FlyingDutchman
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2880
+              PathId = 1
+              SpawnInterval = 4
+            }
+            12 = {
+              Amount = 3
+              DelayUntilSpawn = 27
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 288
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            2 = {
+              Amount = 6
+              DelayUntilSpawn = 1
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 576
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 4
+              DelayUntilSpawn = 2
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 432
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 8
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2592
+              PathId = 2
+              SpawnInterval = 4
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 12
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2304
+              PathId = 1
+              SpawnInterval = 3
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 12.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 432
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            7 = {
+              Amount = 4
+              DelayUntilSpawn = 17
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 576
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 6
+              DelayUntilSpawn = 17.5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 576
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            9 = {
+              Amount = 2
+              DelayUntilSpawn = 19
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 864
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+          }
+          Wave = 19
+        }
+        2 = {
+          Groups = {
+            1 = {
+              Amount = 3
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 157
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 3
+              DelayUntilSpawn = 5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 157
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 10.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 118
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            4 = {
+              Amount = 2
+              DelayUntilSpawn = 13
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 118
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            5 = {
+              Amount = 2
+              DelayUntilSpawn = 15
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 157
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 2
+        }
+        20 = {
+          Groups = {
+            1 = {
+              Amount = 5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 622
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            10 = {
+              Amount = 1
+              DelayUntilSpawn = 22
+              Enemy = KingJellyfish
+              KillRewards = {
+                …
+              }
+              MaxHealth = 4462
+              PathId = 2
+              SpawnInterval = 1
+              SpawnShields = {
+                …
+              }
+            }
+            11 = {
+              Amount = 4
+              DelayUntilSpawn = 30
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 311
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            12 = {
+              Amount = 3
+              DelayUntilSpawn = 31
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 466
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            13 = {
+              Amount = 2
+              DelayUntilSpawn = 32
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 497
+              OtherEffects = {
+                …
+              }
+              PathId = 2
+              SpawnInterval = 0.5
+            }
+            2 = {
+              Amount = 1
+              DelayUntilSpawn = 3
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 932
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            3 = {
+              Amount = 6
+              DelayUntilSpawn = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 622
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 2
+              DelayUntilSpawn = 9
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 2486
+              PathId = 1
+              SpawnInterval = 3
+            }
+            5 = {
+              Amount = 3
+              DelayUntilSpawn = 10.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 466
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 1
+              DelayUntilSpawn = 12
+              Enemy = FlyingDutchman
+              KillRewards = {
+                …
+              }
+              MaxHealth = 3108
+              PathId = 2
+              SpawnInterval = 4
+            }
+            7 = {
+              Amount = 5
+              DelayUntilSpawn = 14
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 622
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 5
+              DelayUntilSpawn = 15
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 622
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            9 = {
+              Amount = 1
+              DelayUntilSpawn = 22
+              Enemy = ManRay
+              KillRewards = {
+                …
+              }
+              MaxHealth = 4462
+              PathId = 1
+              SpawnInterval = 1
+              SpawnShields = {
+                …
+              }
+            }
+          }
+          Wave = 20
+        }
+        3 = {
+          Groups = {
+            1 = {
+              Amount = 2
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 123
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            2 = {
+              Amount = 5
+              DelayUntilSpawn = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 164
+              PathId = 2
+              SpawnInterval = 0.6
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 8
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 246
+              PathId = 1
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            4 = {
+              Amount = 4
+              DelayUntilSpawn = 9
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 164
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 3
+        }
+        4 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 720
+              PathId = 2
+              SpawnInterval = 3
+            }
+            2 = {
+              Amount = 3
+              DelayUntilSpawn = 5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 180
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 10
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 180
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 135
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 22
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 90
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 4
+        }
+        5 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 963
+              PathId = 1
+              SpawnInterval = 4
+            }
+            2 = {
+              Amount = 1
+              DelayUntilSpawn = 3
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 856
+              PathId = 2
+              SpawnInterval = 3
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 963
+              PathId = 2
+              SpawnInterval = 4
+            }
+            4 = {
+              Amount = 2
+              DelayUntilSpawn = 16
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 214
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 2
+              DelayUntilSpawn = 16.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 161
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 20
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 161
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 5
+        }
+        6 = {
+          Groups = {
+            1 = {
+              Amount = 3
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 112
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            2 = {
+              Amount = 3
+              DelayUntilSpawn = 4
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 167
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 4
+              DelayUntilSpawn = 7
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 223
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 4
+              DelayUntilSpawn = 13
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 223
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 2
+              DelayUntilSpawn = 17.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 167
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 2
+              DelayUntilSpawn = 19
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 223
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            7 = {
+              Amount = 1
+              DelayUntilSpawn = 25
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 112
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 6
+        }
+        7 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1066
+              PathId = 1
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            2 = {
+              Amount = 3
+              DelayUntilSpawn = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 178
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 4
+              DelayUntilSpawn = 10
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 237
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 3
+              DelayUntilSpawn = 15
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 237
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 15
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 355
+              PathId = 1
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 19
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 178
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            7 = {
+              Amount = 2
+              DelayUntilSpawn = 24.5
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 118
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 7
+        }
+        8 = {
+          Groups = {
+            1 = {
+              Amount = 2
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1020
+              PathId = 2
+              SpawnInterval = 3
+            }
+            2 = {
+              Amount = 3
+              DelayUntilSpawn = 5
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 204
+              PathId = 1
+              SpawnInterval = 0.7
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 12
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 191
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            4 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Warden
+              KillRewards = {
+                …
+              }
+              MaxHealth = 383
+              PathId = 2
+              SpawnInterval = 0.4
+              SpawnShields = {
+                …
+              }
+            }
+            5 = {
+              Amount = 2
+              DelayUntilSpawn = 15
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 255
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 8
+        }
+        9 = {
+          Groups = {
+            1 = {
+              Amount = 5
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 271
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 6
+              DelayUntilSpawn = 3
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 271
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 10.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 203
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            4 = {
+              Amount = 3
+              DelayUntilSpawn = 11
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 135
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            5 = {
+              Amount = 3
+              DelayUntilSpawn = 12
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 203
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 5
+              DelayUntilSpawn = 18
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 271
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            7 = {
+              Amount = 4
+              DelayUntilSpawn = 20
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 271
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 32
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 135
+              PathId = 2
+              SpawnInterval = 0.25
+            }
+          }
+          Wave = 9
+        }
+      }
+    }
+    Layouts = {
+      1 = {
+        MapModel = Rifts.BoatingSchool.A
+        PathCosmetics = Rifts.BoatingSchool.1
+        PathModel = Rifts.BoatingSchool.1
+      }
+      2 = {
+        MapModel = Rifts.BoatingSchool.A
+        PathCosmetics = Rifts.BoatingSchool.2
+        PathModel = Rifts.BoatingSchool.2
+      }
+      3 = {
+        MapModel = Rifts.BoatingSchool.A
+        PathCosmetics = Rifts.BoatingSchool.3
+        PathModel = Rifts.BoatingSchool.3
+      }
+    }
+    Nightmare = {
+      BaseHealth = 100
+      GoldPerRound = 300
+      StartingGold = 1200
+      Waves = {
+        1 = {
+          Groups = {
+            1 = {
+              Amount = 2
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 2
+              DelayUntilSpawn = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 2
+              DelayUntilSpawn = 8
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            4 = {
+              Amount = 2
+              DelayUntilSpawn = 14
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 148
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+          }
+          Wave = 1
+        }
+        10 = {
+          Groups = {
+            1 = {
+              Amount = 4
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 287
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            2 = {
+              Amount = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+            3 = {
+              Amount = 1
+              DelayUntilSpawn = 6
+              Enemy = MonsterBoatmobile
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1148
+              PathId = 2
+              SpawnInterval = 3
+            }
+            4 = {
+              Amount = 4
+              DelayUntilSpawn = 9
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 287
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            5 = {
+              Amount = 1
+              DelayUntilSpawn = 10.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            6 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = PlanktonGuardianRobot
+              KillRewards = {
+                …
+              }
+              MaxHealth = 3076
+              PathId = 1
+              SpawnInterval = 1
+              SpawnShields = {
+                …
+              }
+            }
+            7 = {
+              Amount = 1
+              DelayUntilSpawn = 14
+              Enemy = Brute
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1291
+              PathId = 2
+              SpawnInterval = 4
+            }
+            8 = {
+              Amount = 3
+              DelayUntilSpawn = 23
+              Enemy = Sprinter
+              KillRewards = {
+                …
+              }
+              MaxHealth = 143
+              PathId = 1
+              SpawnInterval = 0.25
+            }
+            9 = {
+              Amount = 2
+              DelayUntilSpawn = 34
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 215
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 10
+        }
+        11 = {
+          Groups = {
+            1 = {
+              Amount = 4
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              PathId = 1
+              SpawnInterval = 0.7
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 1
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 310
+              PathId = 1
+              SpawnInterval = 0.35
+            }
+            3 = {
+              Amount = 3
+              DelayUntilSpawn = 5
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              OtherEffects = {
+                …
+              }
+              PathId = 2
+              SpawnInterval = 0.5
+            }
+            4 = {
+              Amount = 3
+              DelayUntilSpawn = 9
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 232
+              PathId = 1
+              SpawnInterval = 0.3
+            }
+            5 = {
+              Amount = 5
+              DelayUntilSpawn = 11
+              Enemy = Anchovy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 310
+              PathId = 2
+              SpawnInterval = 0.35
+            }
+            6 = {
+              Amount = 3
+              DelayUntilSpawn = 16
+              Enemy = Rocketeer
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              OtherEffects = {
+                …
+              }
+              PathId = 1
+              SpawnInterval = 0.5
+            }
+            7 = {
+              Amount = 3
+              DelayUntilSpawn = 21
+              Enemy = Rotor
+              KillRewards = {
+                …
+              }
+              MaxHealth = 248
+              PathId = 2
+              SpawnInterval = 0.7
+            }
+            8 = {
+              Amount = 2
+              DelayUntilSpawn = 21.5
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 232
+              PathId = 2
+              SpawnInterval = 0.3
+            }
+          }
+          Wave = 11
+        }
+        12 = {
+          Groups = {
+            1 = {
+              Amount = 1
+              Enemy = Heavy
+              KillRewards = {
+                …
+              }
+              MaxHealth = 1506
+              PathId = 2
+              SpawnInterval = 6
+              SpawnShields = {
+                …
+              }
+            }
+            2 = {
+              Amount = 4
+              DelayUntilSpawn = 3
+              Enemy = Runner
+              KillRewards = {
+                …
+              }
+              MaxHealth = 251
